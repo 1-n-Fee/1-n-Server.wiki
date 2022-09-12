@@ -1,47 +1,34 @@
-### **1. User Service**
+### 1. User Service
+1. [학생회원가입](https://github.com/1-n-Fee/1-n-Server/wiki/%ED%95%99%EC%83%9D%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+2. [로그인](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
+3. [이메일, 비밀번호 찾기](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC,-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0)
+4. [비밀번호, 성별, 닉네임 변경](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8,-%EC%84%B1%EB%B3%84,-%EB%8B%89%EB%84%A4%EC%9E%84-%EB%B3%80%EA%B2%BD)
+5. [마이페이지]()
+6. [로그아웃](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
 
-[[학생회원가입](https://www.notion.so/77f3e38c667e493394ac956cb4c7b227)](https://www.notion.so/77f3e38c667e493394ac956cb4c7b227)
 
-[[로그인](https://www.notion.so/96fa25249a894ecd98ffa77bcfe7e8a4)](https://www.notion.so/96fa25249a894ecd98ffa77bcfe7e8a4)
+### 2. Storemanager Service
+1. [사장님 회원가입](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%82%AC%EC%9E%A5%EB%8B%98-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
+2. [사장님 로그인](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%82%AC%EC%9E%A5%EB%8B%98-%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
-[[이메일, 비밀번호 찾기](https://www.notion.so/86fb7ffb2d47400d91340fa2ecad86b2)](https://www.notion.so/86fb7ffb2d47400d91340fa2ecad86b2)
-
-[[비밀번호, 성별, 닉네임 변경](https://www.notion.so/0b7efa4e77ce4fb38978ad0c1799a4b1)](https://www.notion.so/0b7efa4e77ce4fb38978ad0c1799a4b1)
-
-[[사용자 정보](https://www.notion.so/4cb9696e9e0e48829f3a4b285ee0d6ce)](https://www.notion.so/4cb9696e9e0e48829f3a4b285ee0d6ce)
-
-[[로그아웃](https://www.notion.so/35ab6a42fa5e40c2abc4af14bd4dadd8)](https://www.notion.so/35ab6a42fa5e40c2abc4af14bd4dadd8)
-
-### 2. Storeamanger Service
-
-[[사장님 회원가입](https://www.notion.so/f9e52fb5b618450ea9886f49de590f55)](https://www.notion.so/f9e52fb5b618450ea9886f49de590f55)
-
-[[사장님 로그인](https://www.notion.so/a9c4b7eeb13246eb9efff7f381616ac0)](https://www.notion.so/a9c4b7eeb13246eb9efff7f381616ac0)
 
 ### 3. Store Service
-
-[[음식점 추가](https://www.notion.so/3c83a62d839148b5bf80504110f34226)](https://www.notion.so/3c83a62d839148b5bf80504110f34226)
+1. [음식점 추가](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%9D%8C%EC%8B%9D%EC%A0%90-%EC%B6%94%EA%B0%80
+)
 
 ### 4. Post Service
-
-[[방 조회하기](https://www.notion.so/26aa1c0ecbee47aba0aa5f10b3ec772b)](https://www.notion.so/26aa1c0ecbee47aba0aa5f10b3ec772b)
-
-[[방 만들기](https://www.notion.so/b3ba095e25bb4c348ee3dda336879313)](https://www.notion.so/b3ba095e25bb4c348ee3dda336879313)
-
-[[댓글쓰기, 답글쓰기](https://www.notion.so/893fe075c8f8483b95ec88fc4190772c)](https://www.notion.so/893fe075c8f8483b95ec88fc4190772c)
-
-[[News feed](https://www.notion.so/News-feed-546669e25bf24d87af8e8e05e31b5660)](https://www.notion.so/News-feed-546669e25bf24d87af8e8e05e31b5660)
+1. [방 조회하기](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%B0%A9-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
+2. [방 만들기](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%B0%A9-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+3. [댓글 쓰기, 답글 쓰기](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%8C%93%EA%B8%80%EC%93%B0%EA%B8%B0,-%EB%8B%B5%EA%B8%80%EC%93%B0%EA%B8%B0)
+4. [News feed](https://github.com/1-n-Fee/1-n-Server/wiki/NewsFeed)
 
 ### 5. Proposal Service
-
-[[제안서보내기](https://www.notion.so/4c8c41ff076b4e6e9a3c1ea6ef1dfc26)](https://www.notion.so/4c8c41ff076b4e6e9a3c1ea6ef1dfc26)
-
-[[제안서 확인 및 승인/거절하기](https://www.notion.so/b59720e5e6334a89b411c46fdf03dc9f)](https://www.notion.so/b59720e5e6334a89b411c46fdf03dc9f)
-
-[[제안서 취소하기](https://www.notion.so/41dcff1b105d4992a51b6f8e63c6bc7e)](https://www.notion.so/41dcff1b105d4992a51b6f8e63c6bc7e)
+1. [제안서 보내기](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%A0%9C%EC%95%88%EC%84%9C-%EB%B3%B4%EB%82%B4%EA%B8%B0)
+2. [제안서 확인 및 승인/거절하기](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%A0%9C%EC%95%88%EC%84%9C-%ED%99%95%EC%9D%B8-%EB%B0%8F-%EC%8A%B9%EC%9D%B8,-%EA%B1%B0%EC%A0%88%ED%95%98%EA%B8%B0)
+3. [제안서 취소하기](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%A0%9C%EC%95%88%EC%84%9C-%EC%B7%A8%EC%86%8C%ED%95%98%EA%B8%B0)
 
 ### 6. History Service
-
-[[히스토리 조회](https://www.notion.so/686f42b8dfdd4c55ae7ffedcc9aee9ab)](https://www.notion.so/686f42b8dfdd4c55ae7ffedcc9aee9ab)
+1. [히스토리 조회](https://github.com/1-n-Fee/1-n-Server/wiki/%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%A1%B0%ED%9A%8C)
 
 ### 7. Chat Service
+1. [실시간 채팅](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85)
