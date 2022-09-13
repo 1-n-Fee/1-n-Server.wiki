@@ -3,8 +3,7 @@
 2. [로그인](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 3. [이메일, 비밀번호 찾기](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%9D%B4%EB%A9%94%EC%9D%BC,-%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8-%EC%B0%BE%EA%B8%B0)
 4. [비밀번호, 성별, 닉네임 변경](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%B9%84%EB%B0%80%EB%B2%88%ED%98%B8,-%EC%84%B1%EB%B3%84,-%EB%8B%89%EB%84%A4%EC%9E%84-%EB%B3%80%EA%B2%BD)
-5. [마이페이지]()
-6. [로그아웃](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
+5. [로그아웃](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83)
 
 
 ### 2. Storemanager Service
@@ -13,14 +12,12 @@
 
 
 ### 3. Store Service
-1. [음식점 추가](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%9D%8C%EC%8B%9D%EC%A0%90-%EC%B6%94%EA%B0%80
-)
+1. [음식점 추가](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%9D%8C%EC%8B%9D%EC%A0%90-%EC%B6%94%EA%B0%80)
 
 ### 4. Post Service
 1. [방 조회하기](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%B0%A9-%EC%A1%B0%ED%9A%8C%ED%95%98%EA%B8%B0)
 2. [방 만들기](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%B0%A9-%EB%A7%8C%EB%93%A4%EA%B8%B0)
 3. [댓글 쓰기, 답글 쓰기](https://github.com/1-n-Fee/1-n-Server/wiki/%EB%8C%93%EA%B8%80%EC%93%B0%EA%B8%B0,-%EB%8B%B5%EA%B8%80%EC%93%B0%EA%B8%B0)
-4. [News feed](https://github.com/1-n-Fee/1-n-Server/wiki/NewsFeed)
 
 ### 5. Proposal Service
 1. [제안서 보내기](https://github.com/1-n-Fee/1-n-Server/wiki/%EC%A0%9C%EC%95%88%EC%84%9C-%EB%B3%B4%EB%82%B4%EA%B8%B0)
